@@ -1,0 +1,22 @@
+*.js
+node_modules
+bin/
+.DS_Store
+**/.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local credentials and generated/editor data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+main.crdt
+dclcontext/
+.cursor/
+cursor.config
+cursorignore
+images/scene-thumbnail.png

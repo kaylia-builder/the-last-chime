@@ -1,0 +1,26 @@
+name: test-build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: install dependencies
+        run: npm ci
+      - name: Combat tests
+        run: npm test
+      - name: npm run build
+        run: npm run build
+        env:
+          DCL_DISABLE_ANALYTICS: 'true'
+      - name: Scene structure checks
+        run: npm run check:scene
