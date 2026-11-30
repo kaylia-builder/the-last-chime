@@ -20,15 +20,36 @@ Or open **this `scene` folder** as an existing project in Decentraland Creator H
 
 ## Play
 
-- Move with WASD or your client's movement controls.
-- Press **E** or click **RING THE BELL** to begin.
-- Stand on a golden seal while the targeting ring follows you.
-- When the cross appears and the HUD says **LOCKED. MOVE!**, leave the ring. The locked strike no longer tracks you.
-- Each of the three seals takes two hammer strikes. Broken seals turn green.
-- Once a chain breaks, Mr. Ticktock adds a second, faster strike. Read each new warning.
-- You have four resolve points and a 4:30 encounter limit. Expert runs can finish sooner; the game does not force waiting.
-- Press E or the retry button after a loss. Leaving the arena pauses your encounter.
-- This first version is client-local single-player. Other visitors do not share your boss progress.
+- Move with WASD. Press E or **RING THE BELL** to start; press F to toggle the elevated camera.
+- **Follow the light:** stand on the shining TARGET seal. A ring follows you; when the cross appears and **LOCKED. MOVE!** is shown, leave the ring.
+- Only the lit TARGET seal is vulnerable. Every successful strike moves the light to another intact seal. Dark WAIT seals are shielded. Each seal needs two hits.
+- **Jump the chime:** after the first broken chain, an isolated slow ring teaches SPACE-to-jump without damage. A later chime ring can hurt you. Jump just before it reaches your feet; a text cue accompanies the ring.
+- **Unwind the bell:** after all chains break, the bell descends and exposes a golden key. Dodge its hammer; during the **NOW! UNWIND HIM** opening, circle to the key and hold E for 0.8 seconds. Release, leave the key, or miss the opening and progress for that pull resets.
+- Each successful pull turns the bell and moves the key to its other side. Complete three pulls for victory. Chains alone no longer end the fight.
+- You have four resolve points and a 4:30 encounter limit. Failed runs can be retried. Leaving the arena pauses this local personal challenge.
+- **MUSIC: ON/OFF** toggles background music separately from gameplay sounds. Press Esc for a free cursor.
+- This version is client-local single-player. Visitors do not share boss progress or scores.
+
+## Personal score challenge
+
+Each real strike against a chain earns 100 points. Breaking a complete chain adds
+300 more; winning adds 1,000. A clear also earns 5 points per full second left
+on the 4:30 clock and 500 for taking no hits. Every hit taken deducts 100 points;
+the total cannot be negative. Damaging already-broken seals never earns points.
+
+The HUD shows the current score. The result screen itemizes the score and offers
+**BEAT YOUR SCORE**. Only successful clears set a session best; failed runs show
+a practice score. Tied scores favor fewer hits, then a faster clear. Your best
+survives retries within this scene session, but resets when the scene reloads or
+you leave and reopen it. No global leaderboard or persistent account score is
+implemented.
+
+A hit now shows a brief edge tint, resolve-counter emphasis and a score penalty
+notice. At one resolve point the HUD says **ONE LAST CHANCE**. After taking a hit,
+you get a two-second damage grace period and at least two seconds of recovery
+before the next targeting sequence; movement is never disabled. A strike can
+damage you and the chain together. A lethal hit still damages the targeted chain, but the finale now requires
+you to survive and remove the winding key before a clear is awarded.
 
 ## Validation
 
@@ -42,11 +63,18 @@ The deterministic combat tests cover baiting, target locking, damage, broken sea
 
 ## Editing
 
-All 186 initial entities are authored in `assets/scene/main.composite`, including the boss, towers, chains, seals and hammer. Behavior is in `src/index.ts`; deterministic rules are in `src/game.ts`. The English HUD lives in `src/ui/BellHud.tsx` with a generated-shape UI aggregator.
+All 198 initial entities are authored in `assets/scene/main.composite`, including the boss, towers, chains, seals and hammer. Behavior is in `src/index.ts`; deterministic rules are in `src/game.ts`. The English HUD lives in `src/ui/BellHud.tsx` with a generated-shape UI aggregator.
 
 `scripts/build-scene.mjs` regenerates the scene layout. It replaces the composite and must only run before opening it in Creator Hub, or after closing the scene and deciding to discard visual edits. Never run it while the scene is open in the editor. The game itself does not generate static scenery at runtime.
 
-`scripts/make-audio.py` makes the three original synthesized placeholder effects. They are temporary stylized bell/metal cues, not recorded or final sound design. No third-party art or audio was downloaded.
+`scripts/make-audio.py` makes the three original synthesized placeholder effects. They are temporary stylized bell/metal cues, not recorded or final sound design.
+`scripts/make-music.py` composes **Clockwork Waltz**, an original 16-bar, 96 BPM,
+30-second D-minor music-box loop with circularly mixed note tails. The loop plays
+quietly during the encounter, ducks under critical warnings, and fades out on
+victory or defeat. Victory retains a quiet gap before the final bell. Music can
+be switched off independently. No third-party art or audio was downloaded.
+Further sound design can be refined in REAPER; listening and mix verification in
+the target client are still pending.
 
 ## World target
 

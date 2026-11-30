@@ -64,7 +64,7 @@ box('CrossbeamGold', [8, 9.25, 12.85], [10.4, 0.09, 0.08], 'gold')
 const boss = entity('BellRoot', [8, 4.8, 12.1])
 cyl('BellShoulder', [0, 2.2, 0], [3.6, 1.6, 2.9], 'brass', { parent: boss, top: 0.28, bottom: 0.5 })
 cyl('BellBody', [0, 1.05, 0], [4.7, 1.9, 3.6], 'brass', { parent: boss, top: 0.38, bottom: 0.5 })
-cyl('BellRim', [0, 0.05, 0], [5.2, 0.32, 4.0], 'gold', { parent: boss })
+cyl('BellRim', [0, 0.05, 0], [5.2, 0.32, 4.0], 'gold', { parent: boss, solid: true })
 cyl('BellMouth', [0, -0.13, 0], [4.7, 0.12, 3.5], 'ink', { parent: boss })
 cyl('BellCrown', [0, 3.13, 0], [1.0, 0.6, 0.85], 'gold', { parent: boss })
 box('BellHanger', [0, 3.8, 0], [0.4, 1.2, 0.4], 'brass', { parent: boss, rotation: [0, 0, 8] })
@@ -113,9 +113,9 @@ for (let i = 0; i < 16; i++) {
 box('ReticleCrossA', [0, 0.01, 0], [0.95, 0.04, 0.1], 'white', { parent: reticle, glow: 0.8 })
 box('ReticleCrossB', [0, 0.01, 0], [0.1, 0.04, 0.95], 'white', { parent: reticle, glow: 0.8 })
 const shock = entity('Shockwave', [8, 0.4, 6], [0, 0, 0])
-for (let i = 0; i < 12; i++) {
-  const a = i * Math.PI / 6
-  box(`Shock_${i}`, [Math.sin(a), 0, Math.cos(a)], [0.35, 0.05, 0.09], 'white', { parent: shock, rotation: [0, i * 30, 0], glow: 0.9 })
+for (let i = 0; i < 16; i++) {
+  const a = i * Math.PI / 8
+  box(`Shock_${i}`, [Math.sin(a), 0, Math.cos(a)], [0.35, 0.05, 0.09], 'white', { parent: shock, rotation: [0, i * 22.5, 0], glow: 0.9 })
 }
 text('TitleSign', [8, 2.1, 2.2], 'THE LAST CHIME', 6, 'white')
 text('StartSign', [8, 1.55, 2.2], 'Step inside. Press E to begin.', 2.1, 'gold')
@@ -128,6 +128,18 @@ for (const [i, x, z] of [[0, 3.6, 6], [1, 12.4, 6], [2, 8, 10]]) {
   const id = entity(`AnchorLight_${i}`, [x, 1.3, z])
   comp(id, 'core::LightSource', { type: { $case: 'point', point: {} }, color: rgb(C.gold), intensity: 130, range: 5 })
 }
+// The winding key is exposed only in the final stage; all props remain editor-visible.
+const key = entity('WindingKey', [8, 1.65, 14.1], [0, 0, 0])
+box('KeyStem', [0, 0, 0], [0.2, 0.9, 0.2], 'gold', { parent: key, glow: 0.5 })
+box('KeyWingLeft', [-0.36, 0.3, 0], [0.65, 0.25, 0.16], 'gold', { parent: key, rotation: [0, 0, 15], glow: 0.5 })
+box('KeyWingRight', [0.36, 0.3, 0], [0.65, 0.25, 0.16], 'gold', { parent: key, rotation: [0, 0, -15], glow: 0.5 })
+text('KeyLabel', [8, 2.4, 14.1], '', 2.9, 'mint')
+const music = entity('MusicAudio', [8, 2, 8])
+comp(music, 'core::AudioSource', { audioClipUrl: 'assets/Audio/clockwork-waltz.wav', playing: false, loop: true, global: true, volume: 0.14 })
+// Elevated fixed framing keeps the player's feet and the bell in one view.
+const cameraTarget = entity('ArenaCameraTarget', [8, 3, 8.3])
+const arenaCamera = entity('ArenaCamera', [8, 18.5, 0.5])
+comp(arenaCamera, 'core::VirtualCamera', { fov: 64, lookAtEntity: cameraTarget })
 const result = { version: 1, components: [...data].map(([name, value]) => ({ name, ...(name === 'core-schema::Name' ? { jsonSchema: { type: 'object', properties: { value: { type: 'string', serializationType: 'utf8-string' } }, serializationType: 'map' } } : {}), data: value })) }
 mkdirSync('assets/scene', { recursive: true })
 writeFileSync('assets/scene/main.composite', JSON.stringify(result, null, 2) + '\n')

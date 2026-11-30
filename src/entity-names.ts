@@ -178,6 +178,10 @@ export const sceneNames = [
   "Shock_9",
   "Shock_10",
   "Shock_11",
+  "Shock_12",
+  "Shock_13",
+  "Shock_14",
+  "Shock_15",
   "TitleSign",
   "StartSign",
   "BellAudio",
@@ -185,5 +189,13 @@ export const sceneNames = [
   "FinalAudio",
   "AnchorLight_0",
   "AnchorLight_1",
-  "AnchorLight_2"
+  "AnchorLight_2",
+  "WindingKey",
+  "KeyStem",
+  "KeyWingLeft",
+  "KeyWingRight",
+  "KeyLabel",
+  "MusicAudio",
+  "ArenaCameraTarget",
+  "ArenaCamera"
 ] as const

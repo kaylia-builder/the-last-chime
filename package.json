@@ -1,6 +1,6 @@
 {
   "name": "the-last-chime",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "The Last Chime: a five-minute Decentraland boss encounter",
   "scripts": {
     "start": "sdk-commands start --port 8016",
@@ -8,7 +8,7 @@
     "build": "sdk-commands build",
     "upgrade-sdk": "npm install --save-dev @dcl/sdk@latest",
     "upgrade-sdk:next": "npm install --save-dev @dcl/sdk@next",
-    "test": "node --experimental-strip-types --test tests/game.test.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
     "scene:generate": "node scripts/build-scene.mjs",
     "check:scene": "node scripts/check-scene.mjs",
     "deploy:world": "sdk-commands deploy --target-content https://worlds-content-server.decentraland.org"
