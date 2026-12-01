@@ -3,7 +3,8 @@
   "runtimeVersion": "7",
   "display": {
     "title": "The Last Chime",
-    "description": "A crooked clocktower. An ill-tempered bell. Bait the hammer, break its chains, and steal back the silence. A short single-player boss encounter."
+    "description": "A crooked clocktower. An ill-tempered bell. Bait the hammer, break its chains, and steal back the silence. A short single-player boss encounter.",
+    "navmapThumbnail": "assets/Images/last-chime-cover.jpg"
   },
   "owner": "",
   "contact": {
@@ -15,10 +16,10 @@
     "game"
   ],
   "scene": {
+    "base": "0,0",
     "parcels": [
       "0,0"
-    ],
-    "base": "0,0"
+    ]
   },
   "spawnPoints": [
     {

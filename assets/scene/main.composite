@@ -3,6 +3,60 @@
   "components": [
     {
       "name": "core::Transform",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {
+          "position": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              },
+              "z": {
+                "type": "number"
+              }
+            }
+          },
+          "scale": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              },
+              "z": {
+                "type": "number"
+              }
+            }
+          },
+          "rotation": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              },
+              "z": {
+                "type": "number"
+              },
+              "w": {
+                "type": "number"
+              }
+            }
+          },
+          "parent": {
+            "type": "integer"
+          }
+        },
+        "serializationType": "transform"
+      },
       "data": {
         "512": {
           "json": {
@@ -4165,2666 +4219,60 @@
       }
     },
     {
-      "name": "core-schema::Name",
+      "name": "core::AudioSource",
       "jsonSchema": {
         "type": "object",
-        "properties": {
-          "value": {
-            "type": "string",
-            "serializationType": "utf8-string"
-          }
-        },
-        "serializationType": "map"
+        "properties": {},
+        "serializationType": "protocol-buffer",
+        "protocolBuffer": "PBAudioSource"
       },
       "data": {
-        "512": {
-          "json": {
-            "value": "Island"
-          }
-        },
-        "513": {
-          "json": {
-            "value": "ArenaFloor"
-          }
-        },
-        "514": {
-          "json": {
-            "value": "Paving_0_0"
-          }
-        },
-        "515": {
-          "json": {
-            "value": "Paving_0_1"
-          }
-        },
-        "516": {
-          "json": {
-            "value": "Paving_0_2"
-          }
-        },
-        "517": {
-          "json": {
-            "value": "Paving_0_3"
-          }
-        },
-        "518": {
-          "json": {
-            "value": "Paving_0_4"
-          }
-        },
-        "519": {
-          "json": {
-            "value": "Paving_1_0"
-          }
-        },
-        "520": {
-          "json": {
-            "value": "Paving_1_1"
-          }
-        },
-        "521": {
-          "json": {
-            "value": "Paving_1_2"
-          }
-        },
-        "522": {
-          "json": {
-            "value": "Paving_1_3"
-          }
-        },
-        "523": {
-          "json": {
-            "value": "Paving_1_4"
-          }
-        },
-        "524": {
-          "json": {
-            "value": "Paving_2_0"
-          }
-        },
-        "525": {
-          "json": {
-            "value": "Paving_2_1"
-          }
-        },
-        "526": {
-          "json": {
-            "value": "Paving_2_2"
-          }
-        },
-        "527": {
-          "json": {
-            "value": "Paving_2_3"
-          }
-        },
-        "528": {
-          "json": {
-            "value": "Paving_2_4"
-          }
-        },
-        "529": {
-          "json": {
-            "value": "Paving_3_0"
-          }
-        },
-        "530": {
-          "json": {
-            "value": "Paving_3_1"
-          }
-        },
-        "531": {
-          "json": {
-            "value": "Paving_3_2"
-          }
-        },
-        "532": {
-          "json": {
-            "value": "Paving_3_3"
-          }
-        },
-        "533": {
-          "json": {
-            "value": "Paving_3_4"
-          }
-        },
-        "534": {
-          "json": {
-            "value": "Paving_4_0"
-          }
-        },
-        "535": {
-          "json": {
-            "value": "Paving_4_1"
-          }
-        },
-        "536": {
-          "json": {
-            "value": "Paving_4_2"
-          }
-        },
-        "537": {
-          "json": {
-            "value": "Paving_4_3"
-          }
-        },
-        "538": {
-          "json": {
-            "value": "Paving_4_4"
-          }
-        },
-        "539": {
-          "json": {
-            "value": "WestRailing"
-          }
-        },
-        "540": {
-          "json": {
-            "value": "EastRailing"
-          }
-        },
-        "541": {
-          "json": {
-            "value": "NorthRailing"
-          }
-        },
-        "542": {
-          "json": {
-            "value": "SouthRailing"
-          }
-        },
-        "543": {
-          "json": {
-            "value": "FencePost_1.05_0"
-          }
-        },
-        "544": {
-          "json": {
-            "value": "FencePost_14.95_0"
-          }
-        },
-        "545": {
-          "json": {
-            "value": "FencePost_1.05_1"
-          }
-        },
-        "546": {
-          "json": {
-            "value": "FencePost_14.95_1"
-          }
-        },
-        "547": {
-          "json": {
-            "value": "FencePost_1.05_2"
-          }
-        },
-        "548": {
-          "json": {
-            "value": "FencePost_14.95_2"
-          }
-        },
-        "549": {
-          "json": {
-            "value": "FencePost_1.05_3"
-          }
-        },
-        "550": {
-          "json": {
-            "value": "FencePost_14.95_3"
-          }
-        },
-        "551": {
-          "json": {
-            "value": "FencePost_1.05_4"
-          }
-        },
-        "552": {
-          "json": {
-            "value": "FencePost_14.95_4"
-          }
-        },
-        "553": {
-          "json": {
-            "value": "FencePost_1.05_5"
-          }
-        },
-        "554": {
-          "json": {
-            "value": "FencePost_14.95_5"
-          }
-        },
-        "555": {
-          "json": {
-            "value": "LeftTower"
-          }
-        },
-        "556": {
-          "json": {
-            "value": "LeftTowerBody"
-          }
-        },
-        "557": {
-          "json": {
-            "value": "WindowFrame_Left_0"
-          }
-        },
-        "558": {
-          "json": {
-            "value": "WindowGlow_Left_0"
-          }
-        },
-        "559": {
-          "json": {
-            "value": "WindowFrame_Left_1"
-          }
-        },
-        "560": {
-          "json": {
-            "value": "WindowGlow_Left_1"
-          }
-        },
-        "561": {
-          "json": {
-            "value": "WindowFrame_Left_2"
-          }
-        },
-        "562": {
-          "json": {
-            "value": "WindowGlow_Left_2"
-          }
-        },
-        "563": {
-          "json": {
-            "value": "LeftRoof"
-          }
-        },
-        "564": {
-          "json": {
-            "value": "RightTower"
-          }
-        },
-        "565": {
-          "json": {
-            "value": "RightTowerBody"
-          }
-        },
-        "566": {
-          "json": {
-            "value": "WindowFrame_Right_0"
-          }
-        },
-        "567": {
-          "json": {
-            "value": "WindowGlow_Right_0"
-          }
-        },
-        "568": {
-          "json": {
-            "value": "WindowFrame_Right_1"
-          }
-        },
-        "569": {
-          "json": {
-            "value": "WindowGlow_Right_1"
-          }
-        },
-        "570": {
-          "json": {
-            "value": "WindowFrame_Right_2"
-          }
-        },
-        "571": {
-          "json": {
-            "value": "WindowGlow_Right_2"
-          }
-        },
-        "572": {
-          "json": {
-            "value": "RightRoof"
-          }
-        },
-        "573": {
-          "json": {
-            "value": "CrookedCrossbeam"
-          }
-        },
-        "574": {
-          "json": {
-            "value": "CrossbeamGold"
-          }
-        },
-        "575": {
-          "json": {
-            "value": "BellRoot"
-          }
-        },
-        "576": {
-          "json": {
-            "value": "BellShoulder"
-          }
-        },
-        "577": {
-          "json": {
-            "value": "BellBody"
-          }
-        },
-        "578": {
-          "json": {
-            "value": "BellRim"
-          }
-        },
-        "579": {
-          "json": {
-            "value": "BellMouth"
-          }
-        },
-        "580": {
-          "json": {
-            "value": "BellCrown"
-          }
-        },
-        "581": {
-          "json": {
-            "value": "BellHanger"
-          }
-        },
-        "582": {
-          "json": {
-            "value": "EyeRoot"
-          }
-        },
-        "583": {
-          "json": {
-            "value": "EyeWhite"
-          }
-        },
-        "584": {
-          "json": {
-            "value": "IrisRoot"
-          }
-        },
-        "585": {
-          "json": {
-            "value": "Iris"
-          }
-        },
-        "586": {
-          "json": {
-            "value": "Pupil"
-          }
-        },
-        "587": {
-          "json": {
-            "value": "EyeGlint"
-          }
-        },
-        "588": {
-          "json": {
-            "value": "EyebrowLeft"
-          }
-        },
-        "589": {
-          "json": {
-            "value": "EyebrowRight"
-          }
-        },
-        "590": {
-          "json": {
-            "value": "HourMark_0"
-          }
-        },
-        "591": {
-          "json": {
-            "value": "HourMark_1"
-          }
-        },
-        "592": {
-          "json": {
-            "value": "HourMark_2"
-          }
-        },
-        "593": {
-          "json": {
-            "value": "HourMark_3"
-          }
-        },
-        "594": {
-          "json": {
-            "value": "HourMark_4"
-          }
-        },
-        "595": {
-          "json": {
-            "value": "HourMark_5"
-          }
-        },
-        "596": {
-          "json": {
-            "value": "HourMark_6"
-          }
-        },
-        "597": {
-          "json": {
-            "value": "HourMark_7"
-          }
-        },
-        "598": {
-          "json": {
-            "value": "HourMark_8"
-          }
-        },
-        "599": {
-          "json": {
-            "value": "HourMark_9"
-          }
-        },
-        "600": {
-          "json": {
-            "value": "HourMark_10"
-          }
-        },
-        "601": {
-          "json": {
-            "value": "HourMark_11"
-          }
-        },
-        "602": {
-          "json": {
-            "value": "BossName"
-          }
-        },
-        "603": {
-          "json": {
-            "value": "Anchor_0"
-          }
-        },
-        "604": {
-          "json": {
-            "value": "SealStone_0"
-          }
-        },
-        "605": {
-          "json": {
-            "value": "SealHalo_0"
-          }
-        },
-        "606": {
-          "json": {
-            "value": "SealCore_0"
-          }
-        },
-        "607": {
-          "json": {
-            "value": "Shackle_0"
-          }
-        },
-        "608": {
-          "json": {
-            "value": "ShackleFootA_0"
-          }
-        },
-        "609": {
-          "json": {
-            "value": "ShackleFootB_0"
-          }
-        },
-        "610": {
-          "json": {
-            "value": "ShackleBridge_0"
-          }
-        },
-        "611": {
-          "json": {
-            "value": "SealLabel_0"
-          }
-        },
-        "612": {
-          "json": {
-            "value": "Chain_0"
-          }
-        },
-        "613": {
-          "json": {
-            "value": "ChainLink_0_0"
-          }
-        },
-        "614": {
-          "json": {
-            "value": "ChainLink_0_1"
-          }
-        },
-        "615": {
-          "json": {
-            "value": "ChainLink_0_2"
-          }
-        },
-        "616": {
-          "json": {
-            "value": "ChainLink_0_3"
-          }
-        },
-        "617": {
-          "json": {
-            "value": "ChainLink_0_4"
-          }
-        },
-        "618": {
-          "json": {
-            "value": "ChainLink_0_5"
-          }
-        },
-        "619": {
-          "json": {
-            "value": "ChainLink_0_6"
-          }
-        },
-        "620": {
-          "json": {
-            "value": "Anchor_1"
-          }
-        },
-        "621": {
-          "json": {
-            "value": "SealStone_1"
-          }
-        },
-        "622": {
-          "json": {
-            "value": "SealHalo_1"
-          }
-        },
-        "623": {
-          "json": {
-            "value": "SealCore_1"
-          }
-        },
-        "624": {
-          "json": {
-            "value": "Shackle_1"
-          }
-        },
-        "625": {
-          "json": {
-            "value": "ShackleFootA_1"
-          }
-        },
-        "626": {
-          "json": {
-            "value": "ShackleFootB_1"
-          }
-        },
-        "627": {
-          "json": {
-            "value": "ShackleBridge_1"
-          }
-        },
-        "628": {
-          "json": {
-            "value": "SealLabel_1"
-          }
-        },
-        "629": {
-          "json": {
-            "value": "Chain_1"
-          }
-        },
-        "630": {
-          "json": {
-            "value": "ChainLink_1_0"
-          }
-        },
-        "631": {
-          "json": {
-            "value": "ChainLink_1_1"
-          }
-        },
-        "632": {
-          "json": {
-            "value": "ChainLink_1_2"
-          }
-        },
-        "633": {
-          "json": {
-            "value": "ChainLink_1_3"
-          }
-        },
-        "634": {
-          "json": {
-            "value": "ChainLink_1_4"
-          }
-        },
-        "635": {
-          "json": {
-            "value": "ChainLink_1_5"
-          }
-        },
-        "636": {
-          "json": {
-            "value": "ChainLink_1_6"
-          }
-        },
-        "637": {
-          "json": {
-            "value": "Anchor_2"
-          }
-        },
-        "638": {
-          "json": {
-            "value": "SealStone_2"
-          }
-        },
-        "639": {
-          "json": {
-            "value": "SealHalo_2"
-          }
-        },
-        "640": {
-          "json": {
-            "value": "SealCore_2"
-          }
-        },
-        "641": {
-          "json": {
-            "value": "Shackle_2"
-          }
-        },
-        "642": {
-          "json": {
-            "value": "ShackleFootA_2"
-          }
-        },
-        "643": {
-          "json": {
-            "value": "ShackleFootB_2"
-          }
-        },
-        "644": {
-          "json": {
-            "value": "ShackleBridge_2"
-          }
-        },
-        "645": {
-          "json": {
-            "value": "SealLabel_2"
-          }
-        },
-        "646": {
-          "json": {
-            "value": "Chain_2"
-          }
-        },
-        "647": {
-          "json": {
-            "value": "ChainLink_2_0"
-          }
-        },
-        "648": {
-          "json": {
-            "value": "ChainLink_2_1"
-          }
-        },
-        "649": {
-          "json": {
-            "value": "ChainLink_2_2"
-          }
-        },
-        "650": {
-          "json": {
-            "value": "ChainLink_2_3"
-          }
-        },
-        "651": {
-          "json": {
-            "value": "ChainLink_2_4"
-          }
-        },
-        "652": {
-          "json": {
-            "value": "ChainLink_2_5"
-          }
-        },
-        "653": {
-          "json": {
-            "value": "ChainLink_2_6"
-          }
-        },
-        "654": {
-          "json": {
-            "value": "HammerRoot"
-          }
-        },
-        "655": {
-          "json": {
-            "value": "HammerHead"
-          }
-        },
-        "656": {
-          "json": {
-            "value": "HammerBand"
-          }
-        },
-        "657": {
-          "json": {
-            "value": "HammerHandle"
-          }
-        },
-        "658": {
-          "json": {
-            "value": "ReticleRoot"
-          }
-        },
-        "659": {
-          "json": {
-            "value": "Reticle_0"
-          }
-        },
-        "660": {
-          "json": {
-            "value": "Reticle_1"
-          }
-        },
-        "661": {
-          "json": {
-            "value": "Reticle_2"
-          }
-        },
-        "662": {
-          "json": {
-            "value": "Reticle_3"
-          }
-        },
-        "663": {
-          "json": {
-            "value": "Reticle_4"
-          }
-        },
-        "664": {
-          "json": {
-            "value": "Reticle_5"
-          }
-        },
-        "665": {
-          "json": {
-            "value": "Reticle_6"
-          }
-        },
-        "666": {
-          "json": {
-            "value": "Reticle_7"
-          }
-        },
-        "667": {
-          "json": {
-            "value": "Reticle_8"
-          }
-        },
-        "668": {
-          "json": {
-            "value": "Reticle_9"
-          }
-        },
-        "669": {
-          "json": {
-            "value": "Reticle_10"
-          }
-        },
-        "670": {
-          "json": {
-            "value": "Reticle_11"
-          }
-        },
-        "671": {
-          "json": {
-            "value": "Reticle_12"
-          }
-        },
-        "672": {
-          "json": {
-            "value": "Reticle_13"
-          }
-        },
-        "673": {
-          "json": {
-            "value": "Reticle_14"
-          }
-        },
-        "674": {
-          "json": {
-            "value": "Reticle_15"
-          }
-        },
-        "675": {
-          "json": {
-            "value": "ReticleCrossA"
-          }
-        },
-        "676": {
-          "json": {
-            "value": "ReticleCrossB"
-          }
-        },
-        "677": {
-          "json": {
-            "value": "Shockwave"
-          }
-        },
-        "678": {
-          "json": {
-            "value": "Shock_0"
-          }
-        },
-        "679": {
-          "json": {
-            "value": "Shock_1"
-          }
-        },
-        "680": {
-          "json": {
-            "value": "Shock_2"
-          }
-        },
-        "681": {
-          "json": {
-            "value": "Shock_3"
-          }
-        },
-        "682": {
-          "json": {
-            "value": "Shock_4"
-          }
-        },
-        "683": {
-          "json": {
-            "value": "Shock_5"
-          }
-        },
-        "684": {
-          "json": {
-            "value": "Shock_6"
-          }
-        },
-        "685": {
-          "json": {
-            "value": "Shock_7"
-          }
-        },
-        "686": {
-          "json": {
-            "value": "Shock_8"
-          }
-        },
-        "687": {
-          "json": {
-            "value": "Shock_9"
-          }
-        },
-        "688": {
-          "json": {
-            "value": "Shock_10"
-          }
-        },
-        "689": {
-          "json": {
-            "value": "Shock_11"
-          }
-        },
-        "690": {
-          "json": {
-            "value": "Shock_12"
-          }
-        },
-        "691": {
-          "json": {
-            "value": "Shock_13"
-          }
-        },
-        "692": {
-          "json": {
-            "value": "Shock_14"
-          }
-        },
-        "693": {
-          "json": {
-            "value": "Shock_15"
-          }
-        },
-        "694": {
-          "json": {
-            "value": "TitleSign"
-          }
-        },
-        "695": {
-          "json": {
-            "value": "StartSign"
-          }
-        },
         "696": {
           "json": {
-            "value": "BellAudio"
+            "audioClipUrl": "assets/Audio/strike.wav",
+            "playing": false,
+            "loop": false,
+            "volume": 0.36,
+            "global": true
           }
         },
         "697": {
           "json": {
-            "value": "ChainAudio"
+            "audioClipUrl": "assets/Audio/chain.wav",
+            "playing": false,
+            "loop": false,
+            "volume": 0.3,
+            "global": true
           }
         },
         "698": {
           "json": {
-            "value": "FinalAudio"
-          }
-        },
-        "699": {
-          "json": {
-            "value": "AnchorLight_0"
-          }
-        },
-        "700": {
-          "json": {
-            "value": "AnchorLight_1"
-          }
-        },
-        "701": {
-          "json": {
-            "value": "AnchorLight_2"
-          }
-        },
-        "702": {
-          "json": {
-            "value": "WindingKey"
-          }
-        },
-        "703": {
-          "json": {
-            "value": "KeyStem"
-          }
-        },
-        "704": {
-          "json": {
-            "value": "KeyWingLeft"
-          }
-        },
-        "705": {
-          "json": {
-            "value": "KeyWingRight"
-          }
-        },
-        "706": {
-          "json": {
-            "value": "KeyLabel"
+            "audioClipUrl": "assets/Audio/final.wav",
+            "playing": false,
+            "loop": false,
+            "volume": 0.5,
+            "global": true
           }
         },
         "707": {
           "json": {
-            "value": "MusicAudio"
-          }
-        },
-        "708": {
-          "json": {
-            "value": "ArenaCameraTarget"
-          }
-        },
-        "709": {
-          "json": {
-            "value": "ArenaCamera"
-          }
-        }
-      }
-    },
-    {
-      "name": "core::MeshRenderer",
-      "data": {
-        "512": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "513": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "514": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "515": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "516": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "517": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "518": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "519": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "520": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "521": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "522": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "523": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "524": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "525": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "526": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "527": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "528": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "529": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "530": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "531": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "532": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "533": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "534": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "535": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "536": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "537": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "538": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "539": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "540": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "541": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "542": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "543": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "544": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "545": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "546": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "547": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "548": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "549": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "550": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "551": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "552": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "553": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "554": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "556": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "557": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "558": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "559": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "560": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "561": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "562": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "563": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "565": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "566": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "567": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "568": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "569": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "570": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "571": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "572": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "573": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "574": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "576": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.28,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "577": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.38,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "578": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "579": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "580": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "581": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "583": {
-          "json": {
-            "mesh": {
-              "$case": "sphere",
-              "sphere": {}
-            }
-          }
-        },
-        "585": {
-          "json": {
-            "mesh": {
-              "$case": "sphere",
-              "sphere": {}
-            }
-          }
-        },
-        "586": {
-          "json": {
-            "mesh": {
-              "$case": "sphere",
-              "sphere": {}
-            }
-          }
-        },
-        "587": {
-          "json": {
-            "mesh": {
-              "$case": "sphere",
-              "sphere": {}
-            }
-          }
-        },
-        "588": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "589": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "590": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "591": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "592": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "593": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "594": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "595": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "596": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "597": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "598": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "599": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "600": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "601": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "604": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "605": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "606": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "608": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "609": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "610": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "613": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "614": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "615": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "616": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "617": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "618": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "619": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "621": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "622": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "623": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "625": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "626": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "627": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "630": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "631": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "632": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "633": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "634": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "635": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "636": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "638": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "639": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "640": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "642": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "643": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "644": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "647": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "648": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "649": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "650": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "651": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "652": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "653": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "655": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "656": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "657": {
-          "json": {
-            "mesh": {
-              "$case": "cylinder",
-              "cylinder": {
-                "radiusTop": 0.5,
-                "radiusBottom": 0.5
-              }
-            }
-          }
-        },
-        "659": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "660": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "661": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "662": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "663": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "664": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "665": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "666": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "667": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "668": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "669": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "670": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "671": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "672": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "673": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "674": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "675": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "676": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "678": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "679": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "680": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "681": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "682": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "683": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "684": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "685": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "686": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "687": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "688": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "689": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "690": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "691": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "692": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "693": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "703": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "704": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
-          }
-        },
-        "705": {
-          "json": {
-            "mesh": {
-              "$case": "box",
-              "box": {
-                "uvs": []
-              }
-            }
+            "audioClipUrl": "assets/Audio/clockwork-waltz.wav",
+            "playing": false,
+            "loop": true,
+            "global": true,
+            "volume": 0.14
           }
         }
       }
     },
     {
       "name": "core::Material",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {},
+        "serializationType": "protocol-buffer",
+        "protocolBuffer": "PBMaterial"
+      },
       "data": {
         "512": {
           "json": {
@@ -10602,6 +8050,12 @@
     },
     {
       "name": "core::MeshCollider",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {},
+        "serializationType": "protocol-buffer",
+        "protocolBuffer": "PBMeshCollider"
+      },
       "data": {
         "512": {
           "json": {
@@ -10669,7 +8123,2678 @@
       }
     },
     {
+      "name": "core::MeshRenderer",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {},
+        "serializationType": "protocol-buffer",
+        "protocolBuffer": "PBMeshRenderer"
+      },
+      "data": {
+        "512": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "513": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "514": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "515": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "516": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "517": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "518": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "519": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "520": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "521": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "522": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "523": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "524": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "525": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "526": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "527": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "528": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "529": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "530": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "531": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "532": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "533": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "534": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "535": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "536": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "537": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "538": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "539": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "540": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "541": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "542": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "543": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "544": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "545": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "546": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "547": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "548": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "549": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "550": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "551": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "552": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "553": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "554": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "556": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "557": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "558": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "559": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "560": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "561": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "562": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "563": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "565": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "566": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "567": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "568": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "569": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "570": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "571": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "572": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "573": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "574": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "576": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.28,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "577": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.38,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "578": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "579": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "580": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "581": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "583": {
+          "json": {
+            "mesh": {
+              "$case": "sphere",
+              "sphere": {}
+            }
+          }
+        },
+        "585": {
+          "json": {
+            "mesh": {
+              "$case": "sphere",
+              "sphere": {}
+            }
+          }
+        },
+        "586": {
+          "json": {
+            "mesh": {
+              "$case": "sphere",
+              "sphere": {}
+            }
+          }
+        },
+        "587": {
+          "json": {
+            "mesh": {
+              "$case": "sphere",
+              "sphere": {}
+            }
+          }
+        },
+        "588": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "589": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "590": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "591": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "592": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "593": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "594": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "595": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "596": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "597": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "598": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "599": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "600": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "601": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "604": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "605": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "606": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "608": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "609": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "610": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "613": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "614": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "615": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "616": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "617": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "618": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "619": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "621": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "622": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "623": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "625": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "626": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "627": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "630": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "631": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "632": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "633": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "634": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "635": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "636": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "638": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "639": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "640": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "642": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "643": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "644": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "647": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "648": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "649": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "650": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "651": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "652": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "653": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "655": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "656": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "657": {
+          "json": {
+            "mesh": {
+              "$case": "cylinder",
+              "cylinder": {
+                "radiusTop": 0.5,
+                "radiusBottom": 0.5
+              }
+            }
+          }
+        },
+        "659": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "660": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "661": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "662": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "663": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "664": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "665": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "666": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "667": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "668": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "669": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "670": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "671": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "672": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "673": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "674": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "675": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "676": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "678": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "679": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "680": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "681": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "682": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "683": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "684": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "685": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "686": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "687": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "688": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "689": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "690": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "691": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "692": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "693": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "703": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "704": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        },
+        "705": {
+          "json": {
+            "mesh": {
+              "$case": "box",
+              "box": {
+                "uvs": []
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "core-schema::Name",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "serializationType": "utf8-string"
+          }
+        },
+        "serializationType": "map"
+      },
+      "data": {
+        "512": {
+          "json": {
+            "value": "Island"
+          }
+        },
+        "513": {
+          "json": {
+            "value": "ArenaFloor"
+          }
+        },
+        "514": {
+          "json": {
+            "value": "Paving_0_0"
+          }
+        },
+        "515": {
+          "json": {
+            "value": "Paving_0_1"
+          }
+        },
+        "516": {
+          "json": {
+            "value": "Paving_0_2"
+          }
+        },
+        "517": {
+          "json": {
+            "value": "Paving_0_3"
+          }
+        },
+        "518": {
+          "json": {
+            "value": "Paving_0_4"
+          }
+        },
+        "519": {
+          "json": {
+            "value": "Paving_1_0"
+          }
+        },
+        "520": {
+          "json": {
+            "value": "Paving_1_1"
+          }
+        },
+        "521": {
+          "json": {
+            "value": "Paving_1_2"
+          }
+        },
+        "522": {
+          "json": {
+            "value": "Paving_1_3"
+          }
+        },
+        "523": {
+          "json": {
+            "value": "Paving_1_4"
+          }
+        },
+        "524": {
+          "json": {
+            "value": "Paving_2_0"
+          }
+        },
+        "525": {
+          "json": {
+            "value": "Paving_2_1"
+          }
+        },
+        "526": {
+          "json": {
+            "value": "Paving_2_2"
+          }
+        },
+        "527": {
+          "json": {
+            "value": "Paving_2_3"
+          }
+        },
+        "528": {
+          "json": {
+            "value": "Paving_2_4"
+          }
+        },
+        "529": {
+          "json": {
+            "value": "Paving_3_0"
+          }
+        },
+        "530": {
+          "json": {
+            "value": "Paving_3_1"
+          }
+        },
+        "531": {
+          "json": {
+            "value": "Paving_3_2"
+          }
+        },
+        "532": {
+          "json": {
+            "value": "Paving_3_3"
+          }
+        },
+        "533": {
+          "json": {
+            "value": "Paving_3_4"
+          }
+        },
+        "534": {
+          "json": {
+            "value": "Paving_4_0"
+          }
+        },
+        "535": {
+          "json": {
+            "value": "Paving_4_1"
+          }
+        },
+        "536": {
+          "json": {
+            "value": "Paving_4_2"
+          }
+        },
+        "537": {
+          "json": {
+            "value": "Paving_4_3"
+          }
+        },
+        "538": {
+          "json": {
+            "value": "Paving_4_4"
+          }
+        },
+        "539": {
+          "json": {
+            "value": "WestRailing"
+          }
+        },
+        "540": {
+          "json": {
+            "value": "EastRailing"
+          }
+        },
+        "541": {
+          "json": {
+            "value": "NorthRailing"
+          }
+        },
+        "542": {
+          "json": {
+            "value": "SouthRailing"
+          }
+        },
+        "543": {
+          "json": {
+            "value": "FencePost_1.05_0"
+          }
+        },
+        "544": {
+          "json": {
+            "value": "FencePost_14.95_0"
+          }
+        },
+        "545": {
+          "json": {
+            "value": "FencePost_1.05_1"
+          }
+        },
+        "546": {
+          "json": {
+            "value": "FencePost_14.95_1"
+          }
+        },
+        "547": {
+          "json": {
+            "value": "FencePost_1.05_2"
+          }
+        },
+        "548": {
+          "json": {
+            "value": "FencePost_14.95_2"
+          }
+        },
+        "549": {
+          "json": {
+            "value": "FencePost_1.05_3"
+          }
+        },
+        "550": {
+          "json": {
+            "value": "FencePost_14.95_3"
+          }
+        },
+        "551": {
+          "json": {
+            "value": "FencePost_1.05_4"
+          }
+        },
+        "552": {
+          "json": {
+            "value": "FencePost_14.95_4"
+          }
+        },
+        "553": {
+          "json": {
+            "value": "FencePost_1.05_5"
+          }
+        },
+        "554": {
+          "json": {
+            "value": "FencePost_14.95_5"
+          }
+        },
+        "555": {
+          "json": {
+            "value": "LeftTower"
+          }
+        },
+        "556": {
+          "json": {
+            "value": "LeftTowerBody"
+          }
+        },
+        "557": {
+          "json": {
+            "value": "WindowFrame_Left_0"
+          }
+        },
+        "558": {
+          "json": {
+            "value": "WindowGlow_Left_0"
+          }
+        },
+        "559": {
+          "json": {
+            "value": "WindowFrame_Left_1"
+          }
+        },
+        "560": {
+          "json": {
+            "value": "WindowGlow_Left_1"
+          }
+        },
+        "561": {
+          "json": {
+            "value": "WindowFrame_Left_2"
+          }
+        },
+        "562": {
+          "json": {
+            "value": "WindowGlow_Left_2"
+          }
+        },
+        "563": {
+          "json": {
+            "value": "LeftRoof"
+          }
+        },
+        "564": {
+          "json": {
+            "value": "RightTower"
+          }
+        },
+        "565": {
+          "json": {
+            "value": "RightTowerBody"
+          }
+        },
+        "566": {
+          "json": {
+            "value": "WindowFrame_Right_0"
+          }
+        },
+        "567": {
+          "json": {
+            "value": "WindowGlow_Right_0"
+          }
+        },
+        "568": {
+          "json": {
+            "value": "WindowFrame_Right_1"
+          }
+        },
+        "569": {
+          "json": {
+            "value": "WindowGlow_Right_1"
+          }
+        },
+        "570": {
+          "json": {
+            "value": "WindowFrame_Right_2"
+          }
+        },
+        "571": {
+          "json": {
+            "value": "WindowGlow_Right_2"
+          }
+        },
+        "572": {
+          "json": {
+            "value": "RightRoof"
+          }
+        },
+        "573": {
+          "json": {
+            "value": "CrookedCrossbeam"
+          }
+        },
+        "574": {
+          "json": {
+            "value": "CrossbeamGold"
+          }
+        },
+        "575": {
+          "json": {
+            "value": "BellRoot"
+          }
+        },
+        "576": {
+          "json": {
+            "value": "BellShoulder"
+          }
+        },
+        "577": {
+          "json": {
+            "value": "BellBody"
+          }
+        },
+        "578": {
+          "json": {
+            "value": "BellRim"
+          }
+        },
+        "579": {
+          "json": {
+            "value": "BellMouth"
+          }
+        },
+        "580": {
+          "json": {
+            "value": "BellCrown"
+          }
+        },
+        "581": {
+          "json": {
+            "value": "BellHanger"
+          }
+        },
+        "582": {
+          "json": {
+            "value": "EyeRoot"
+          }
+        },
+        "583": {
+          "json": {
+            "value": "EyeWhite"
+          }
+        },
+        "584": {
+          "json": {
+            "value": "IrisRoot"
+          }
+        },
+        "585": {
+          "json": {
+            "value": "Iris"
+          }
+        },
+        "586": {
+          "json": {
+            "value": "Pupil"
+          }
+        },
+        "587": {
+          "json": {
+            "value": "EyeGlint"
+          }
+        },
+        "588": {
+          "json": {
+            "value": "EyebrowLeft"
+          }
+        },
+        "589": {
+          "json": {
+            "value": "EyebrowRight"
+          }
+        },
+        "590": {
+          "json": {
+            "value": "HourMark_0"
+          }
+        },
+        "591": {
+          "json": {
+            "value": "HourMark_1"
+          }
+        },
+        "592": {
+          "json": {
+            "value": "HourMark_2"
+          }
+        },
+        "593": {
+          "json": {
+            "value": "HourMark_3"
+          }
+        },
+        "594": {
+          "json": {
+            "value": "HourMark_4"
+          }
+        },
+        "595": {
+          "json": {
+            "value": "HourMark_5"
+          }
+        },
+        "596": {
+          "json": {
+            "value": "HourMark_6"
+          }
+        },
+        "597": {
+          "json": {
+            "value": "HourMark_7"
+          }
+        },
+        "598": {
+          "json": {
+            "value": "HourMark_8"
+          }
+        },
+        "599": {
+          "json": {
+            "value": "HourMark_9"
+          }
+        },
+        "600": {
+          "json": {
+            "value": "HourMark_10"
+          }
+        },
+        "601": {
+          "json": {
+            "value": "HourMark_11"
+          }
+        },
+        "602": {
+          "json": {
+            "value": "BossName"
+          }
+        },
+        "603": {
+          "json": {
+            "value": "Anchor_0"
+          }
+        },
+        "604": {
+          "json": {
+            "value": "SealStone_0"
+          }
+        },
+        "605": {
+          "json": {
+            "value": "SealHalo_0"
+          }
+        },
+        "606": {
+          "json": {
+            "value": "SealCore_0"
+          }
+        },
+        "607": {
+          "json": {
+            "value": "Shackle_0"
+          }
+        },
+        "608": {
+          "json": {
+            "value": "ShackleFootA_0"
+          }
+        },
+        "609": {
+          "json": {
+            "value": "ShackleFootB_0"
+          }
+        },
+        "610": {
+          "json": {
+            "value": "ShackleBridge_0"
+          }
+        },
+        "611": {
+          "json": {
+            "value": "SealLabel_0"
+          }
+        },
+        "612": {
+          "json": {
+            "value": "Chain_0"
+          }
+        },
+        "613": {
+          "json": {
+            "value": "ChainLink_0_0"
+          }
+        },
+        "614": {
+          "json": {
+            "value": "ChainLink_0_1"
+          }
+        },
+        "615": {
+          "json": {
+            "value": "ChainLink_0_2"
+          }
+        },
+        "616": {
+          "json": {
+            "value": "ChainLink_0_3"
+          }
+        },
+        "617": {
+          "json": {
+            "value": "ChainLink_0_4"
+          }
+        },
+        "618": {
+          "json": {
+            "value": "ChainLink_0_5"
+          }
+        },
+        "619": {
+          "json": {
+            "value": "ChainLink_0_6"
+          }
+        },
+        "620": {
+          "json": {
+            "value": "Anchor_1"
+          }
+        },
+        "621": {
+          "json": {
+            "value": "SealStone_1"
+          }
+        },
+        "622": {
+          "json": {
+            "value": "SealHalo_1"
+          }
+        },
+        "623": {
+          "json": {
+            "value": "SealCore_1"
+          }
+        },
+        "624": {
+          "json": {
+            "value": "Shackle_1"
+          }
+        },
+        "625": {
+          "json": {
+            "value": "ShackleFootA_1"
+          }
+        },
+        "626": {
+          "json": {
+            "value": "ShackleFootB_1"
+          }
+        },
+        "627": {
+          "json": {
+            "value": "ShackleBridge_1"
+          }
+        },
+        "628": {
+          "json": {
+            "value": "SealLabel_1"
+          }
+        },
+        "629": {
+          "json": {
+            "value": "Chain_1"
+          }
+        },
+        "630": {
+          "json": {
+            "value": "ChainLink_1_0"
+          }
+        },
+        "631": {
+          "json": {
+            "value": "ChainLink_1_1"
+          }
+        },
+        "632": {
+          "json": {
+            "value": "ChainLink_1_2"
+          }
+        },
+        "633": {
+          "json": {
+            "value": "ChainLink_1_3"
+          }
+        },
+        "634": {
+          "json": {
+            "value": "ChainLink_1_4"
+          }
+        },
+        "635": {
+          "json": {
+            "value": "ChainLink_1_5"
+          }
+        },
+        "636": {
+          "json": {
+            "value": "ChainLink_1_6"
+          }
+        },
+        "637": {
+          "json": {
+            "value": "Anchor_2"
+          }
+        },
+        "638": {
+          "json": {
+            "value": "SealStone_2"
+          }
+        },
+        "639": {
+          "json": {
+            "value": "SealHalo_2"
+          }
+        },
+        "640": {
+          "json": {
+            "value": "SealCore_2"
+          }
+        },
+        "641": {
+          "json": {
+            "value": "Shackle_2"
+          }
+        },
+        "642": {
+          "json": {
+            "value": "ShackleFootA_2"
+          }
+        },
+        "643": {
+          "json": {
+            "value": "ShackleFootB_2"
+          }
+        },
+        "644": {
+          "json": {
+            "value": "ShackleBridge_2"
+          }
+        },
+        "645": {
+          "json": {
+            "value": "SealLabel_2"
+          }
+        },
+        "646": {
+          "json": {
+            "value": "Chain_2"
+          }
+        },
+        "647": {
+          "json": {
+            "value": "ChainLink_2_0"
+          }
+        },
+        "648": {
+          "json": {
+            "value": "ChainLink_2_1"
+          }
+        },
+        "649": {
+          "json": {
+            "value": "ChainLink_2_2"
+          }
+        },
+        "650": {
+          "json": {
+            "value": "ChainLink_2_3"
+          }
+        },
+        "651": {
+          "json": {
+            "value": "ChainLink_2_4"
+          }
+        },
+        "652": {
+          "json": {
+            "value": "ChainLink_2_5"
+          }
+        },
+        "653": {
+          "json": {
+            "value": "ChainLink_2_6"
+          }
+        },
+        "654": {
+          "json": {
+            "value": "HammerRoot"
+          }
+        },
+        "655": {
+          "json": {
+            "value": "HammerHead"
+          }
+        },
+        "656": {
+          "json": {
+            "value": "HammerBand"
+          }
+        },
+        "657": {
+          "json": {
+            "value": "HammerHandle"
+          }
+        },
+        "658": {
+          "json": {
+            "value": "ReticleRoot"
+          }
+        },
+        "659": {
+          "json": {
+            "value": "Reticle_0"
+          }
+        },
+        "660": {
+          "json": {
+            "value": "Reticle_1"
+          }
+        },
+        "661": {
+          "json": {
+            "value": "Reticle_2"
+          }
+        },
+        "662": {
+          "json": {
+            "value": "Reticle_3"
+          }
+        },
+        "663": {
+          "json": {
+            "value": "Reticle_4"
+          }
+        },
+        "664": {
+          "json": {
+            "value": "Reticle_5"
+          }
+        },
+        "665": {
+          "json": {
+            "value": "Reticle_6"
+          }
+        },
+        "666": {
+          "json": {
+            "value": "Reticle_7"
+          }
+        },
+        "667": {
+          "json": {
+            "value": "Reticle_8"
+          }
+        },
+        "668": {
+          "json": {
+            "value": "Reticle_9"
+          }
+        },
+        "669": {
+          "json": {
+            "value": "Reticle_10"
+          }
+        },
+        "670": {
+          "json": {
+            "value": "Reticle_11"
+          }
+        },
+        "671": {
+          "json": {
+            "value": "Reticle_12"
+          }
+        },
+        "672": {
+          "json": {
+            "value": "Reticle_13"
+          }
+        },
+        "673": {
+          "json": {
+            "value": "Reticle_14"
+          }
+        },
+        "674": {
+          "json": {
+            "value": "Reticle_15"
+          }
+        },
+        "675": {
+          "json": {
+            "value": "ReticleCrossA"
+          }
+        },
+        "676": {
+          "json": {
+            "value": "ReticleCrossB"
+          }
+        },
+        "677": {
+          "json": {
+            "value": "Shockwave"
+          }
+        },
+        "678": {
+          "json": {
+            "value": "Shock_0"
+          }
+        },
+        "679": {
+          "json": {
+            "value": "Shock_1"
+          }
+        },
+        "680": {
+          "json": {
+            "value": "Shock_2"
+          }
+        },
+        "681": {
+          "json": {
+            "value": "Shock_3"
+          }
+        },
+        "682": {
+          "json": {
+            "value": "Shock_4"
+          }
+        },
+        "683": {
+          "json": {
+            "value": "Shock_5"
+          }
+        },
+        "684": {
+          "json": {
+            "value": "Shock_6"
+          }
+        },
+        "685": {
+          "json": {
+            "value": "Shock_7"
+          }
+        },
+        "686": {
+          "json": {
+            "value": "Shock_8"
+          }
+        },
+        "687": {
+          "json": {
+            "value": "Shock_9"
+          }
+        },
+        "688": {
+          "json": {
+            "value": "Shock_10"
+          }
+        },
+        "689": {
+          "json": {
+            "value": "Shock_11"
+          }
+        },
+        "690": {
+          "json": {
+            "value": "Shock_12"
+          }
+        },
+        "691": {
+          "json": {
+            "value": "Shock_13"
+          }
+        },
+        "692": {
+          "json": {
+            "value": "Shock_14"
+          }
+        },
+        "693": {
+          "json": {
+            "value": "Shock_15"
+          }
+        },
+        "694": {
+          "json": {
+            "value": "TitleSign"
+          }
+        },
+        "695": {
+          "json": {
+            "value": "StartSign"
+          }
+        },
+        "696": {
+          "json": {
+            "value": "BellAudio"
+          }
+        },
+        "697": {
+          "json": {
+            "value": "ChainAudio"
+          }
+        },
+        "698": {
+          "json": {
+            "value": "FinalAudio"
+          }
+        },
+        "699": {
+          "json": {
+            "value": "AnchorLight_0"
+          }
+        },
+        "700": {
+          "json": {
+            "value": "AnchorLight_1"
+          }
+        },
+        "701": {
+          "json": {
+            "value": "AnchorLight_2"
+          }
+        },
+        "702": {
+          "json": {
+            "value": "WindingKey"
+          }
+        },
+        "703": {
+          "json": {
+            "value": "KeyStem"
+          }
+        },
+        "704": {
+          "json": {
+            "value": "KeyWingLeft"
+          }
+        },
+        "705": {
+          "json": {
+            "value": "KeyWingRight"
+          }
+        },
+        "706": {
+          "json": {
+            "value": "KeyLabel"
+          }
+        },
+        "707": {
+          "json": {
+            "value": "MusicAudio"
+          }
+        },
+        "708": {
+          "json": {
+            "value": "ArenaCameraTarget"
+          }
+        },
+        "709": {
+          "json": {
+            "value": "ArenaCamera"
+          }
+        }
+      }
+    },
+    {
       "name": "core::TextShape",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {},
+        "serializationType": "protocol-buffer",
+        "protocolBuffer": "PBTextShape"
+      },
       "data": {
         "602": {
           "json": {
@@ -10807,48 +10932,59 @@
       }
     },
     {
-      "name": "core::AudioSource",
+      "name": "core::VirtualCamera",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {},
+        "serializationType": "protocol-buffer",
+        "protocolBuffer": "PBVirtualCamera"
+      },
       "data": {
-        "696": {
+        "709": {
           "json": {
-            "audioClipUrl": "assets/Audio/strike.wav",
-            "playing": false,
-            "loop": false,
-            "volume": 0.36,
-            "global": true
+            "fov": 64,
+            "lookAtEntity": 708
+          }
+        }
+      }
+    },
+    {
+      "name": "core-schema::Tags",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "serializationType": "utf8-string"
+            },
+            "serializationType": "array"
           }
         },
-        "697": {
+        "serializationType": "map"
+      },
+      "data": {
+        "0": {
           "json": {
-            "audioClipUrl": "assets/Audio/chain.wav",
-            "playing": false,
-            "loop": false,
-            "volume": 0.3,
-            "global": true
-          }
-        },
-        "698": {
-          "json": {
-            "audioClipUrl": "assets/Audio/final.wav",
-            "playing": false,
-            "loop": false,
-            "volume": 0.5,
-            "global": true
-          }
-        },
-        "707": {
-          "json": {
-            "audioClipUrl": "assets/Audio/clockwork-waltz.wav",
-            "playing": false,
-            "loop": true,
-            "global": true,
-            "volume": 0.14
+            "tags": [
+              "Tag Group 1",
+              "Tag Group 2",
+              "Tag Group 3",
+              "Tag Group 4"
+            ]
           }
         }
       }
     },
     {
       "name": "core::LightSource",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {},
+        "serializationType": "protocol-buffer",
+        "protocolBuffer": "PBLightSource"
+      },
       "data": {
         "699": {
           "json": {
@@ -10898,12 +11034,1802 @@
       }
     },
     {
-      "name": "core::VirtualCamera",
+      "name": "inspector::Nodes",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "entity": {
+                  "type": "integer",
+                  "serializationType": "entity"
+                },
+                "open": {
+                  "type": "boolean",
+                  "serializationType": "optional",
+                  "optionalJsonSchema": {
+                    "type": "boolean",
+                    "serializationType": "boolean"
+                  }
+                },
+                "children": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "serializationType": "entity"
+                  },
+                  "serializationType": "array"
+                }
+              },
+              "serializationType": "map"
+            },
+            "serializationType": "array"
+          }
+        },
+        "serializationType": "map"
+      },
       "data": {
-        "709": {
+        "0": {
           "json": {
-            "fov": 64,
-            "lookAtEntity": 708
+            "value": [
+              {
+                "entity": 0,
+                "open": true,
+                "children": [
+                  512,
+                  513,
+                  514,
+                  515,
+                  516,
+                  517,
+                  518,
+                  519,
+                  520,
+                  521,
+                  522,
+                  523,
+                  524,
+                  525,
+                  526,
+                  527,
+                  528,
+                  529,
+                  530,
+                  531,
+                  532,
+                  533,
+                  534,
+                  535,
+                  536,
+                  537,
+                  538,
+                  539,
+                  540,
+                  541,
+                  542,
+                  543,
+                  544,
+                  545,
+                  546,
+                  547,
+                  548,
+                  549,
+                  550,
+                  551,
+                  552,
+                  553,
+                  554,
+                  555,
+                  564,
+                  573,
+                  574,
+                  575,
+                  602,
+                  603,
+                  611,
+                  612,
+                  620,
+                  628,
+                  629,
+                  637,
+                  645,
+                  646,
+                  654,
+                  658,
+                  677,
+                  694,
+                  695,
+                  696,
+                  697,
+                  698,
+                  699,
+                  700,
+                  701,
+                  702,
+                  706,
+                  707,
+                  708,
+                  709
+                ]
+              },
+              {
+                "entity": 512,
+                "children": []
+              },
+              {
+                "entity": 513,
+                "children": []
+              },
+              {
+                "entity": 514,
+                "children": []
+              },
+              {
+                "entity": 515,
+                "children": []
+              },
+              {
+                "entity": 516,
+                "children": []
+              },
+              {
+                "entity": 517,
+                "children": []
+              },
+              {
+                "entity": 518,
+                "children": []
+              },
+              {
+                "entity": 519,
+                "children": []
+              },
+              {
+                "entity": 520,
+                "children": []
+              },
+              {
+                "entity": 521,
+                "children": []
+              },
+              {
+                "entity": 522,
+                "children": []
+              },
+              {
+                "entity": 523,
+                "children": []
+              },
+              {
+                "entity": 524,
+                "children": []
+              },
+              {
+                "entity": 525,
+                "children": []
+              },
+              {
+                "entity": 526,
+                "children": []
+              },
+              {
+                "entity": 527,
+                "children": []
+              },
+              {
+                "entity": 528,
+                "children": []
+              },
+              {
+                "entity": 529,
+                "children": []
+              },
+              {
+                "entity": 530,
+                "children": []
+              },
+              {
+                "entity": 531,
+                "children": []
+              },
+              {
+                "entity": 532,
+                "children": []
+              },
+              {
+                "entity": 533,
+                "children": []
+              },
+              {
+                "entity": 534,
+                "children": []
+              },
+              {
+                "entity": 535,
+                "children": []
+              },
+              {
+                "entity": 536,
+                "children": []
+              },
+              {
+                "entity": 537,
+                "children": []
+              },
+              {
+                "entity": 538,
+                "children": []
+              },
+              {
+                "entity": 539,
+                "children": []
+              },
+              {
+                "entity": 540,
+                "children": []
+              },
+              {
+                "entity": 541,
+                "children": []
+              },
+              {
+                "entity": 542,
+                "children": []
+              },
+              {
+                "entity": 543,
+                "children": []
+              },
+              {
+                "entity": 544,
+                "children": []
+              },
+              {
+                "entity": 545,
+                "children": []
+              },
+              {
+                "entity": 546,
+                "children": []
+              },
+              {
+                "entity": 547,
+                "children": []
+              },
+              {
+                "entity": 548,
+                "children": []
+              },
+              {
+                "entity": 549,
+                "children": []
+              },
+              {
+                "entity": 550,
+                "children": []
+              },
+              {
+                "entity": 551,
+                "children": []
+              },
+              {
+                "entity": 552,
+                "children": []
+              },
+              {
+                "entity": 553,
+                "children": []
+              },
+              {
+                "entity": 554,
+                "children": []
+              },
+              {
+                "entity": 555,
+                "children": [
+                  556,
+                  557,
+                  558,
+                  559,
+                  560,
+                  561,
+                  562,
+                  563
+                ]
+              },
+              {
+                "entity": 556,
+                "children": []
+              },
+              {
+                "entity": 557,
+                "children": []
+              },
+              {
+                "entity": 558,
+                "children": []
+              },
+              {
+                "entity": 559,
+                "children": []
+              },
+              {
+                "entity": 560,
+                "children": []
+              },
+              {
+                "entity": 561,
+                "children": []
+              },
+              {
+                "entity": 562,
+                "children": []
+              },
+              {
+                "entity": 563,
+                "children": []
+              },
+              {
+                "entity": 564,
+                "children": [
+                  565,
+                  566,
+                  567,
+                  568,
+                  569,
+                  570,
+                  571,
+                  572
+                ]
+              },
+              {
+                "entity": 565,
+                "children": []
+              },
+              {
+                "entity": 566,
+                "children": []
+              },
+              {
+                "entity": 567,
+                "children": []
+              },
+              {
+                "entity": 568,
+                "children": []
+              },
+              {
+                "entity": 569,
+                "children": []
+              },
+              {
+                "entity": 570,
+                "children": []
+              },
+              {
+                "entity": 571,
+                "children": []
+              },
+              {
+                "entity": 572,
+                "children": []
+              },
+              {
+                "entity": 573,
+                "children": []
+              },
+              {
+                "entity": 574,
+                "children": []
+              },
+              {
+                "entity": 575,
+                "children": [
+                  576,
+                  577,
+                  578,
+                  579,
+                  580,
+                  581,
+                  582,
+                  590,
+                  591,
+                  592,
+                  593,
+                  594,
+                  595,
+                  596,
+                  597,
+                  598,
+                  599,
+                  600,
+                  601
+                ]
+              },
+              {
+                "entity": 576,
+                "children": []
+              },
+              {
+                "entity": 577,
+                "children": []
+              },
+              {
+                "entity": 578,
+                "children": []
+              },
+              {
+                "entity": 579,
+                "children": []
+              },
+              {
+                "entity": 580,
+                "children": []
+              },
+              {
+                "entity": 581,
+                "children": []
+              },
+              {
+                "entity": 582,
+                "children": [
+                  583,
+                  584,
+                  588,
+                  589
+                ]
+              },
+              {
+                "entity": 583,
+                "children": []
+              },
+              {
+                "entity": 584,
+                "children": [
+                  585,
+                  586,
+                  587
+                ]
+              },
+              {
+                "entity": 585,
+                "children": []
+              },
+              {
+                "entity": 586,
+                "children": []
+              },
+              {
+                "entity": 587,
+                "children": []
+              },
+              {
+                "entity": 588,
+                "children": []
+              },
+              {
+                "entity": 589,
+                "children": []
+              },
+              {
+                "entity": 590,
+                "children": []
+              },
+              {
+                "entity": 591,
+                "children": []
+              },
+              {
+                "entity": 592,
+                "children": []
+              },
+              {
+                "entity": 593,
+                "children": []
+              },
+              {
+                "entity": 594,
+                "children": []
+              },
+              {
+                "entity": 595,
+                "children": []
+              },
+              {
+                "entity": 596,
+                "children": []
+              },
+              {
+                "entity": 597,
+                "children": []
+              },
+              {
+                "entity": 598,
+                "children": []
+              },
+              {
+                "entity": 599,
+                "children": []
+              },
+              {
+                "entity": 600,
+                "children": []
+              },
+              {
+                "entity": 601,
+                "children": []
+              },
+              {
+                "entity": 602,
+                "children": []
+              },
+              {
+                "entity": 603,
+                "children": [
+                  604,
+                  605,
+                  606,
+                  607
+                ]
+              },
+              {
+                "entity": 604,
+                "children": []
+              },
+              {
+                "entity": 605,
+                "children": []
+              },
+              {
+                "entity": 606,
+                "children": []
+              },
+              {
+                "entity": 607,
+                "children": [
+                  608,
+                  609,
+                  610
+                ]
+              },
+              {
+                "entity": 608,
+                "children": []
+              },
+              {
+                "entity": 609,
+                "children": []
+              },
+              {
+                "entity": 610,
+                "children": []
+              },
+              {
+                "entity": 611,
+                "children": []
+              },
+              {
+                "entity": 612,
+                "children": [
+                  613,
+                  614,
+                  615,
+                  616,
+                  617,
+                  618,
+                  619
+                ]
+              },
+              {
+                "entity": 613,
+                "children": []
+              },
+              {
+                "entity": 614,
+                "children": []
+              },
+              {
+                "entity": 615,
+                "children": []
+              },
+              {
+                "entity": 616,
+                "children": []
+              },
+              {
+                "entity": 617,
+                "children": []
+              },
+              {
+                "entity": 618,
+                "children": []
+              },
+              {
+                "entity": 619,
+                "children": []
+              },
+              {
+                "entity": 620,
+                "children": [
+                  621,
+                  622,
+                  623,
+                  624
+                ]
+              },
+              {
+                "entity": 621,
+                "children": []
+              },
+              {
+                "entity": 622,
+                "children": []
+              },
+              {
+                "entity": 623,
+                "children": []
+              },
+              {
+                "entity": 624,
+                "children": [
+                  625,
+                  626,
+                  627
+                ]
+              },
+              {
+                "entity": 625,
+                "children": []
+              },
+              {
+                "entity": 626,
+                "children": []
+              },
+              {
+                "entity": 627,
+                "children": []
+              },
+              {
+                "entity": 628,
+                "children": []
+              },
+              {
+                "entity": 629,
+                "children": [
+                  630,
+                  631,
+                  632,
+                  633,
+                  634,
+                  635,
+                  636
+                ]
+              },
+              {
+                "entity": 630,
+                "children": []
+              },
+              {
+                "entity": 631,
+                "children": []
+              },
+              {
+                "entity": 632,
+                "children": []
+              },
+              {
+                "entity": 633,
+                "children": []
+              },
+              {
+                "entity": 634,
+                "children": []
+              },
+              {
+                "entity": 635,
+                "children": []
+              },
+              {
+                "entity": 636,
+                "children": []
+              },
+              {
+                "entity": 637,
+                "children": [
+                  638,
+                  639,
+                  640,
+                  641
+                ]
+              },
+              {
+                "entity": 638,
+                "children": []
+              },
+              {
+                "entity": 639,
+                "children": []
+              },
+              {
+                "entity": 640,
+                "children": []
+              },
+              {
+                "entity": 641,
+                "children": [
+                  642,
+                  643,
+                  644
+                ]
+              },
+              {
+                "entity": 642,
+                "children": []
+              },
+              {
+                "entity": 643,
+                "children": []
+              },
+              {
+                "entity": 644,
+                "children": []
+              },
+              {
+                "entity": 645,
+                "children": []
+              },
+              {
+                "entity": 646,
+                "children": [
+                  647,
+                  648,
+                  649,
+                  650,
+                  651,
+                  652,
+                  653
+                ]
+              },
+              {
+                "entity": 647,
+                "children": []
+              },
+              {
+                "entity": 648,
+                "children": []
+              },
+              {
+                "entity": 649,
+                "children": []
+              },
+              {
+                "entity": 650,
+                "children": []
+              },
+              {
+                "entity": 651,
+                "children": []
+              },
+              {
+                "entity": 652,
+                "children": []
+              },
+              {
+                "entity": 653,
+                "children": []
+              },
+              {
+                "entity": 654,
+                "children": [
+                  655,
+                  656,
+                  657
+                ]
+              },
+              {
+                "entity": 655,
+                "children": []
+              },
+              {
+                "entity": 656,
+                "children": []
+              },
+              {
+                "entity": 657,
+                "children": []
+              },
+              {
+                "entity": 658,
+                "children": [
+                  659,
+                  660,
+                  661,
+                  662,
+                  663,
+                  664,
+                  665,
+                  666,
+                  667,
+                  668,
+                  669,
+                  670,
+                  671,
+                  672,
+                  673,
+                  674,
+                  675,
+                  676
+                ]
+              },
+              {
+                "entity": 659,
+                "children": []
+              },
+              {
+                "entity": 660,
+                "children": []
+              },
+              {
+                "entity": 661,
+                "children": []
+              },
+              {
+                "entity": 662,
+                "children": []
+              },
+              {
+                "entity": 663,
+                "children": []
+              },
+              {
+                "entity": 664,
+                "children": []
+              },
+              {
+                "entity": 665,
+                "children": []
+              },
+              {
+                "entity": 666,
+                "children": []
+              },
+              {
+                "entity": 667,
+                "children": []
+              },
+              {
+                "entity": 668,
+                "children": []
+              },
+              {
+                "entity": 669,
+                "children": []
+              },
+              {
+                "entity": 670,
+                "children": []
+              },
+              {
+                "entity": 671,
+                "children": []
+              },
+              {
+                "entity": 672,
+                "children": []
+              },
+              {
+                "entity": 673,
+                "children": []
+              },
+              {
+                "entity": 674,
+                "children": []
+              },
+              {
+                "entity": 675,
+                "children": []
+              },
+              {
+                "entity": 676,
+                "children": []
+              },
+              {
+                "entity": 677,
+                "children": [
+                  678,
+                  679,
+                  680,
+                  681,
+                  682,
+                  683,
+                  684,
+                  685,
+                  686,
+                  687,
+                  688,
+                  689,
+                  690,
+                  691,
+                  692,
+                  693
+                ]
+              },
+              {
+                "entity": 678,
+                "children": []
+              },
+              {
+                "entity": 679,
+                "children": []
+              },
+              {
+                "entity": 680,
+                "children": []
+              },
+              {
+                "entity": 681,
+                "children": []
+              },
+              {
+                "entity": 682,
+                "children": []
+              },
+              {
+                "entity": 683,
+                "children": []
+              },
+              {
+                "entity": 684,
+                "children": []
+              },
+              {
+                "entity": 685,
+                "children": []
+              },
+              {
+                "entity": 686,
+                "children": []
+              },
+              {
+                "entity": 687,
+                "children": []
+              },
+              {
+                "entity": 688,
+                "children": []
+              },
+              {
+                "entity": 689,
+                "children": []
+              },
+              {
+                "entity": 690,
+                "children": []
+              },
+              {
+                "entity": 691,
+                "children": []
+              },
+              {
+                "entity": 692,
+                "children": []
+              },
+              {
+                "entity": 693,
+                "children": []
+              },
+              {
+                "entity": 694,
+                "children": []
+              },
+              {
+                "entity": 695,
+                "children": []
+              },
+              {
+                "entity": 696,
+                "children": []
+              },
+              {
+                "entity": 697,
+                "children": []
+              },
+              {
+                "entity": 698,
+                "children": []
+              },
+              {
+                "entity": 699,
+                "children": []
+              },
+              {
+                "entity": 700,
+                "children": []
+              },
+              {
+                "entity": 701,
+                "children": []
+              },
+              {
+                "entity": 702,
+                "children": [
+                  703,
+                  704,
+                  705
+                ]
+              },
+              {
+                "entity": 703,
+                "children": []
+              },
+              {
+                "entity": 704,
+                "children": []
+              },
+              {
+                "entity": 705,
+                "children": []
+              },
+              {
+                "entity": 706,
+                "children": []
+              },
+              {
+                "entity": 707,
+                "children": []
+              },
+              {
+                "entity": 708,
+                "children": []
+              },
+              {
+                "entity": 709,
+                "children": []
+              },
+              {
+                "entity": 1,
+                "children": []
+              },
+              {
+                "entity": 2,
+                "children": []
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "inspector::SceneMetadata-v6",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "string",
+              "serializationType": "utf8-string"
+            }
+          },
+          "description": {
+            "type": "string",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "string",
+              "serializationType": "utf8-string"
+            }
+          },
+          "thumbnail": {
+            "type": "string",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "string",
+              "serializationType": "utf8-string"
+            }
+          },
+          "ageRating": {
+            "type": "string",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "string",
+              "enum": [
+                "T",
+                "A"
+              ],
+              "default": "A",
+              "serializationType": "enum-string",
+              "enumObject": {
+                "Teen": "T",
+                "Adult": "A"
+              }
+            }
+          },
+          "categories": {
+            "type": "array",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "art",
+                  "game",
+                  "casino",
+                  "social",
+                  "music",
+                  "fashion",
+                  "crypto",
+                  "education",
+                  "shop",
+                  "business",
+                  "sports"
+                ],
+                "default": "game",
+                "serializationType": "enum-string",
+                "enumObject": {
+                  "ART": "art",
+                  "GAME": "game",
+                  "CASINO": "casino",
+                  "SOCIAL": "social",
+                  "MUSIC": "music",
+                  "FASHION": "fashion",
+                  "CRYPTO": "crypto",
+                  "EDUCATION": "education",
+                  "SHOP": "shop",
+                  "BUSINESS": "business",
+                  "SPORTS": "sports"
+                }
+              },
+              "serializationType": "array"
+            }
+          },
+          "author": {
+            "type": "string",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "string",
+              "serializationType": "utf8-string"
+            }
+          },
+          "email": {
+            "type": "string",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "string",
+              "serializationType": "utf8-string"
+            }
+          },
+          "tags": {
+            "type": "array",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "serializationType": "utf8-string"
+              },
+              "serializationType": "array"
+            }
+          },
+          "layout": {
+            "type": "object",
+            "properties": {
+              "base": {
+                "type": "object",
+                "properties": {
+                  "x": {
+                    "type": "integer",
+                    "serializationType": "int32"
+                  },
+                  "y": {
+                    "type": "integer",
+                    "serializationType": "int32"
+                  }
+                },
+                "serializationType": "map"
+              },
+              "parcels": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "x": {
+                      "type": "integer",
+                      "serializationType": "int32"
+                    },
+                    "y": {
+                      "type": "integer",
+                      "serializationType": "int32"
+                    }
+                  },
+                  "serializationType": "map"
+                },
+                "serializationType": "array"
+              }
+            },
+            "serializationType": "map"
+          },
+          "silenceVoiceChat": {
+            "type": "boolean",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "boolean",
+              "serializationType": "boolean"
+            }
+          },
+          "disablePortableExperiences": {
+            "type": "boolean",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "boolean",
+              "serializationType": "boolean"
+            }
+          },
+          "spawnPoints": {
+            "type": "array",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "serializationType": "utf8-string"
+                  },
+                  "default": {
+                    "type": "boolean",
+                    "serializationType": "optional",
+                    "optionalJsonSchema": {
+                      "type": "boolean",
+                      "serializationType": "boolean"
+                    }
+                  },
+                  "position": {
+                    "type": "object",
+                    "properties": {
+                      "x": {
+                        "type": "object",
+                        "properties": {
+                          "single": {
+                            "type": "number",
+                            "serializationType": "float32"
+                          },
+                          "range": {
+                            "type": "array",
+                            "items": {
+                              "type": "number",
+                              "serializationType": "float32"
+                            },
+                            "serializationType": "array"
+                          }
+                        },
+                        "serializationType": "one-of"
+                      },
+                      "y": {
+                        "type": "object",
+                        "properties": {
+                          "single": {
+                            "type": "number",
+                            "serializationType": "float32"
+                          },
+                          "range": {
+                            "type": "array",
+                            "items": {
+                              "type": "number",
+                              "serializationType": "float32"
+                            },
+                            "serializationType": "array"
+                          }
+                        },
+                        "serializationType": "one-of"
+                      },
+                      "z": {
+                        "type": "object",
+                        "properties": {
+                          "single": {
+                            "type": "number",
+                            "serializationType": "float32"
+                          },
+                          "range": {
+                            "type": "array",
+                            "items": {
+                              "type": "number",
+                              "serializationType": "float32"
+                            },
+                            "serializationType": "array"
+                          }
+                        },
+                        "serializationType": "one-of"
+                      }
+                    },
+                    "serializationType": "map"
+                  },
+                  "cameraTarget": {
+                    "type": "object",
+                    "serializationType": "optional",
+                    "optionalJsonSchema": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "serializationType": "float32"
+                        },
+                        "y": {
+                          "type": "number",
+                          "serializationType": "float32"
+                        },
+                        "z": {
+                          "type": "number",
+                          "serializationType": "float32"
+                        }
+                      },
+                      "serializationType": "map"
+                    }
+                  }
+                },
+                "serializationType": "map"
+              },
+              "serializationType": "array"
+            }
+          },
+          "skyboxConfig": {
+            "type": "object",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "object",
+              "properties": {
+                "fixedTime": {
+                  "type": "integer",
+                  "serializationType": "optional",
+                  "optionalJsonSchema": {
+                    "type": "integer",
+                    "serializationType": "int32"
+                  }
+                },
+                "transitionMode": {
+                  "type": "integer",
+                  "serializationType": "optional",
+                  "optionalJsonSchema": {
+                    "type": "integer",
+                    "enum": [
+                      0,
+                      1
+                    ],
+                    "default": 0,
+                    "serializationType": "enum-int",
+                    "enumObject": {
+                      "0": "TM_FORWARD",
+                      "1": "TM_BACKWARD",
+                      "TM_FORWARD": 0,
+                      "TM_BACKWARD": 1
+                    }
+                  }
+                }
+              },
+              "serializationType": "map"
+            }
+          },
+          "creator": {
+            "type": "string",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "string",
+              "serializationType": "utf8-string"
+            }
+          },
+          "disableNearbyVoiceChat": {
+            "type": "boolean",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "boolean",
+              "serializationType": "boolean"
+            }
+          },
+          "hideLandscapeTerrain": {
+            "type": "boolean",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "boolean",
+              "serializationType": "boolean"
+            }
+          },
+          "multiplayerServer": {
+            "type": "boolean",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "boolean",
+              "serializationType": "boolean"
+            }
+          },
+          "logsPermissions": {
+            "type": "array",
+            "serializationType": "optional",
+            "optionalJsonSchema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "serializationType": "utf8-string"
+              },
+              "serializationType": "array"
+            }
+          }
+        },
+        "serializationType": "map"
+      },
+      "data": {
+        "0": {
+          "json": {
+            "name": "The Last Chime",
+            "description": "A crooked clocktower. An ill-tempered bell. Bait the hammer, break its chains, and steal back the silence. A short single-player boss encounter.",
+            "thumbnail": "assets/Images/last-chime-cover.jpg",
+            "categories": [
+              "game"
+            ],
+            "author": "Kaylia",
+            "email": "",
+            "tags": [],
+            "layout": {
+              "parcels": [
+                {
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "base": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            "silenceVoiceChat": false,
+            "disablePortableExperiences": false,
+            "spawnPoints": [
+              {
+                "name": "The Clocktower",
+                "default": true,
+                "position": {
+                  "x": {
+                    "$case": "single",
+                    "value": 8
+                  },
+                  "y": {
+                    "$case": "single",
+                    "value": 0.4
+                  },
+                  "z": {
+                    "$case": "single",
+                    "value": 3.2
+                  }
+                },
+                "cameraTarget": {
+                  "x": 8,
+                  "y": 5.5,
+                  "z": 12
+                }
+              }
+            ],
+            "skyboxConfig": {},
+            "creator": "",
+            "disableNearbyVoiceChat": false,
+            "hideLandscapeTerrain": true,
+            "multiplayerServer": false,
+            "logsPermissions": []
+          }
+        }
+      }
+    },
+    {
+      "name": "asset-packs::ActionTypes",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "serializationType": "utf8-string"
+                },
+                "jsonSchema": {
+                  "type": "string",
+                  "serializationType": "utf8-string"
+                }
+              },
+              "serializationType": "map"
+            },
+            "serializationType": "array"
+          }
+        },
+        "serializationType": "map"
+      },
+      "data": {
+        "0": {
+          "json": {
+            "value": [
+              {
+                "type": "play_animation",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"animation\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"loop\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}},\"shouldReset\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "stop_animation",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "set_state",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"state\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "start_tween",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"type\":{\"type\":\"string\",\"enum\":[\"move_item\",\"rotate_item\",\"scale_item\",\"keep_rotating_item\"],\"default\":\"move_item\",\"serializationType\":\"enum-string\",\"enumObject\":{\"MOVE_ITEM\":\"move_item\",\"ROTATE_ITEM\":\"rotate_item\",\"SCALE_ITEM\":\"scale_item\",\"KEEP_ROTATING_ITEM\":\"keep_rotating_item\"}},\"end\":{\"type\":\"object\",\"properties\":{\"x\":{\"type\":\"number\"},\"y\":{\"type\":\"number\"},\"z\":{\"type\":\"number\"},\"w\":{\"type\":\"number\"}},\"serializationType\":\"vector3\"},\"interpolationType\":{\"type\":\"string\",\"enum\":[\"linear\",\"easeinquad\",\"easeoutquad\",\"easequad\",\"easeinsine\",\"easeoutsine\",\"easeinoutsine\",\"easeinexpo\",\"easeoutexpo\",\"easeinoutexpo\",\"easeinelastic\",\"easeoutelastic\",\"easeinoutelastic\",\"easeinbounce\",\"easeoutbounce\",\"easeinoutbounce\"],\"default\":\"linear\",\"serializationType\":\"enum-string\",\"enumObject\":{\"LINEAR\":\"linear\",\"EASEINQUAD\":\"easeinquad\",\"EASEOUTQUAD\":\"easeoutquad\",\"EASEQUAD\":\"easequad\",\"EASEINSINE\":\"easeinsine\",\"EASEOUTSINE\":\"easeoutsine\",\"EASESINE\":\"easeinoutsine\",\"EASEINEXPO\":\"easeinexpo\",\"EASEOUTEXPO\":\"easeoutexpo\",\"EASEEXPO\":\"easeinoutexpo\",\"EASEINELASTIC\":\"easeinelastic\",\"EASEOUTELASTIC\":\"easeoutelastic\",\"EASEELASTIC\":\"easeinoutelastic\",\"EASEINBOUNCE\":\"easeinbounce\",\"EASEOUTEBOUNCE\":\"easeoutbounce\",\"EASEBOUNCE\":\"easeinoutbounce\"}},\"duration\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"relative\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"},\"direction\":{\"type\":\"object\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"object\",\"properties\":{\"x\":{\"type\":\"number\"},\"y\":{\"type\":\"number\"},\"z\":{\"type\":\"number\"},\"w\":{\"type\":\"number\"}},\"serializationType\":\"vector3\"}},\"speed\":{\"type\":\"number\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"number\",\"serializationType\":\"float32\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "set_counter",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"counter\":{\"type\":\"integer\",\"serializationType\":\"int32\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "increment_counter",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"amount\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"serializationType\":\"int32\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "decrease_counter",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"amount\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"serializationType\":\"int32\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "play_sound",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"src\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"loop\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}},\"volume\":{\"type\":\"number\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"number\",\"serializationType\":\"float32\"}},\"global\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "stop_sound",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "set_visibility",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"visible\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"},\"physicsCollider\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}},\"collider\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"enum\":[0,1,2,4,8,16,32,64,128,256,512,1024,2048,4096,8192,16384,32768],\"default\":1,\"serializationType\":\"enum-int\",\"enumObject\":{\"0\":\"CL_NONE\",\"1\":\"CL_POINTER\",\"2\":\"CL_PHYSICS\",\"4\":\"CL_RESERVED1\",\"8\":\"CL_RESERVED2\",\"16\":\"CL_RESERVED3\",\"32\":\"CL_RESERVED4\",\"64\":\"CL_RESERVED5\",\"128\":\"CL_RESERVED6\",\"256\":\"CL_CUSTOM1\",\"512\":\"CL_CUSTOM2\",\"1024\":\"CL_CUSTOM3\",\"2048\":\"CL_CUSTOM4\",\"4096\":\"CL_CUSTOM5\",\"8192\":\"CL_CUSTOM6\",\"16384\":\"CL_CUSTOM7\",\"32768\":\"CL_CUSTOM8\",\"CL_NONE\":0,\"CL_POINTER\":1,\"CL_PHYSICS\":2,\"CL_RESERVED1\":4,\"CL_RESERVED2\":8,\"CL_RESERVED3\":16,\"CL_RESERVED4\":32,\"CL_RESERVED5\":64,\"CL_RESERVED6\":128,\"CL_CUSTOM1\":256,\"CL_CUSTOM2\":512,\"CL_CUSTOM3\":1024,\"CL_CUSTOM4\":2048,\"CL_CUSTOM5\":4096,\"CL_CUSTOM6\":8192,\"CL_CUSTOM7\":16384,\"CL_CUSTOM8\":32768}}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "attach_to_player",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"anchorPointId\":{\"type\":\"integer\",\"serializationType\":\"int32\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "detach_from_player",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "play_video_stream",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"src\":{\"type\":\"string\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"}},\"loop\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}},\"volume\":{\"type\":\"number\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"number\",\"serializationType\":\"float32\"}},\"dclCast\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "stop_video_stream",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "play_audio_stream",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"url\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"volume\":{\"type\":\"number\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"number\",\"serializationType\":\"float32\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "stop_audio_stream",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "teleport_player",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"mode\":{\"type\":\"string\",\"enum\":[\"to_coordinates\",\"to_world\"],\"default\":\"to_coordinates\",\"serializationType\":\"enum-string\",\"enumObject\":{\"TO_COORDINATES\":\"to_coordinates\",\"TO_WORLD\":\"to_world\"}},\"x\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"serializationType\":\"int32\"}},\"y\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"serializationType\":\"int32\"}},\"realm\":{\"type\":\"string\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "move_player",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"position\":{\"type\":\"object\",\"properties\":{\"x\":{\"type\":\"number\"},\"y\":{\"type\":\"number\"},\"z\":{\"type\":\"number\"},\"w\":{\"type\":\"number\"}},\"serializationType\":\"vector3\"},\"cameraTarget\":{\"type\":\"object\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"object\",\"properties\":{\"x\":{\"type\":\"number\"},\"y\":{\"type\":\"number\"},\"z\":{\"type\":\"number\"},\"w\":{\"type\":\"number\"}},\"serializationType\":\"vector3\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "play_default_emote",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"emote\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "play_custom_emote",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"src\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"loop\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "open_link",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"url\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "show_text",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"hideAfterSeconds\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"font\":{\"type\":\"integer\",\"enum\":[0,1,2],\"default\":0,\"serializationType\":\"enum-int\",\"enumObject\":{\"0\":\"F_SANS_SERIF\",\"1\":\"F_SERIF\",\"2\":\"F_MONOSPACE\",\"F_SANS_SERIF\":0,\"F_SERIF\":1,\"F_MONOSPACE\":2}},\"fontSize\":{\"type\":\"number\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"number\",\"serializationType\":\"float32\"}},\"textAlign\":{\"type\":\"integer\",\"enum\":[0,1,2,3,4,5,6,7,8],\"default\":4,\"serializationType\":\"enum-int\",\"enumObject\":{\"0\":\"TAM_TOP_LEFT\",\"1\":\"TAM_TOP_CENTER\",\"2\":\"TAM_TOP_RIGHT\",\"3\":\"TAM_MIDDLE_LEFT\",\"4\":\"TAM_MIDDLE_CENTER\",\"5\":\"TAM_MIDDLE_RIGHT\",\"6\":\"TAM_BOTTOM_LEFT\",\"7\":\"TAM_BOTTOM_CENTER\",\"8\":\"TAM_BOTTOM_RIGHT\",\"TAM_TOP_LEFT\":0,\"TAM_TOP_CENTER\":1,\"TAM_TOP_RIGHT\":2,\"TAM_MIDDLE_LEFT\":3,\"TAM_MIDDLE_CENTER\":4,\"TAM_MIDDLE_RIGHT\":5,\"TAM_BOTTOM_LEFT\":6,\"TAM_BOTTOM_CENTER\":7,\"TAM_BOTTOM_RIGHT\":8}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "hide_text",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "start_delay",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"actions\":{\"type\":\"array\",\"items\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"serializationType\":\"array\"},\"timeout\":{\"type\":\"number\",\"serializationType\":\"float32\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "stop_delay",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"action\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "start_loop",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"actions\":{\"type\":\"array\",\"items\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"serializationType\":\"array\"},\"interval\":{\"type\":\"number\",\"serializationType\":\"float32\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "stop_loop",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"action\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "clone_entity",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"position\":{\"type\":\"object\",\"properties\":{\"x\":{\"type\":\"number\"},\"y\":{\"type\":\"number\"},\"z\":{\"type\":\"number\"},\"w\":{\"type\":\"number\"}},\"serializationType\":\"vector3\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "remove_entity",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "show_image",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"src\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"align\":{\"type\":\"integer\",\"enum\":[0,1,2,3,4,5,6,7,8],\"default\":4,\"serializationType\":\"enum-int\",\"enumObject\":{\"0\":\"TAM_TOP_LEFT\",\"1\":\"TAM_TOP_CENTER\",\"2\":\"TAM_TOP_RIGHT\",\"3\":\"TAM_MIDDLE_LEFT\",\"4\":\"TAM_MIDDLE_CENTER\",\"5\":\"TAM_MIDDLE_RIGHT\",\"6\":\"TAM_BOTTOM_LEFT\",\"7\":\"TAM_BOTTOM_CENTER\",\"8\":\"TAM_BOTTOM_RIGHT\",\"TAM_TOP_LEFT\":0,\"TAM_TOP_CENTER\":1,\"TAM_TOP_RIGHT\":2,\"TAM_MIDDLE_LEFT\":3,\"TAM_MIDDLE_CENTER\":4,\"TAM_MIDDLE_RIGHT\":5,\"TAM_BOTTOM_LEFT\":6,\"TAM_BOTTOM_CENTER\":7,\"TAM_BOTTOM_RIGHT\":8}},\"height\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"width\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"hideAfterSeconds\":{\"type\":\"number\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"number\",\"serializationType\":\"float32\"}},\"text\":{\"type\":\"string\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"}},\"fontSize\":{\"type\":\"number\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"number\",\"serializationType\":\"float32\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "hide_image",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"imageEntity\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"serializationType\":\"int32\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "damage",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"radius\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"layer\":{\"type\":\"string\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"string\",\"enum\":[\"all\",\"player\",\"non_player\"],\"default\":\"all\",\"serializationType\":\"enum-string\",\"enumObject\":{\"ALL\":\"all\",\"PLAYER\":\"player\",\"NON_PLAYER\":\"non_player\"}}},\"hits\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"serializationType\":\"int32\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "move_player_here",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "player_face_item",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "place_on_player",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "rotate_as_player",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "place_on_camera",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "rotate_as_camera",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "set_position",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"x\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"y\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"z\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"relative\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "set_rotation",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"x\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"y\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"z\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"relative\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "set_scale",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"x\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"y\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"z\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"relative\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "follow_player",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"speed\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"x\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"},\"y\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"},\"z\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"},\"minDistance\":{\"type\":\"number\",\"serializationType\":\"float32\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "stop_following_player",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "random",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"actions\":{\"type\":\"array\",\"items\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"serializationType\":\"array\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "batch",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"actions\":{\"type\":\"array\",\"items\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"serializationType\":\"array\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "heal_player",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"multiplier\":{\"type\":\"integer\",\"serializationType\":\"int32\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "claim_airdrop",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "lights_on",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "lights_off",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "lights_modify",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"active\":{\"type\":\"boolean\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"boolean\",\"serializationType\":\"boolean\"}},\"color\":{\"type\":\"object\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"object\",\"properties\":{\"r\":{\"type\":\"number\"},\"g\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"}},\"serializationType\":\"color3\"}},\"intensity\":{\"type\":\"number\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"number\",\"serializationType\":\"float32\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "change_camera",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"virtualCameraEntity\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"serializationType\":\"entity\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "change_text",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"fontSize\":{\"type\":\"number\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"number\",\"serializationType\":\"float32\"}},\"color\":{\"type\":\"object\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"object\",\"properties\":{\"r\":{\"type\":\"number\"},\"g\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"},\"a\":{\"type\":\"number\"}},\"serializationType\":\"color4\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "stop_tween",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "slide_texture",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"direction\":{\"type\":\"object\",\"properties\":{\"x\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"y\":{\"type\":\"number\",\"serializationType\":\"float32\"}},\"serializationType\":\"map\"},\"speed\":{\"type\":\"number\",\"serializationType\":\"float32\"},\"movementType\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"enum\":[0,1],\"default\":0,\"serializationType\":\"enum-int\",\"enumObject\":{\"0\":\"TMT_OFFSET\",\"1\":\"TMT_TILING\",\"TMT_OFFSET\":0,\"TMT_TILING\":1}}},\"duration\":{\"type\":\"number\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"number\",\"serializationType\":\"float32\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "freeze_player",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "unfreeze_player",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "change_collisions",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"visibleCollisions\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"serializationType\":\"int32\"}},\"invisibleCollisions\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"serializationType\":\"int32\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "change_skybox",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"time\":{\"type\":\"integer\",\"serializationType\":\"int32\"},\"direction\":{\"type\":\"integer\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"integer\",\"serializationType\":\"int32\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "reset_skybox",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "call_script_method",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"scriptPath\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"methodName\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"params\":{\"type\":\"object\",\"serializationType\":\"optional\",\"optionalJsonSchema\":{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "log_to_console",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"message\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"}},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "delete",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{},\"serializationType\":\"map\"}"
+              },
+              {
+                "type": "spawn_entity",
+                "jsonSchema": "{\"type\":\"object\",\"properties\":{\"src\":{\"type\":\"string\",\"serializationType\":\"utf8-string\"},\"position\":{\"type\":\"object\",\"properties\":{\"x\":{\"type\":\"number\"},\"y\":{\"type\":\"number\"},\"z\":{\"type\":\"number\"},\"w\":{\"type\":\"number\"}},\"serializationType\":\"vector3\"}},\"serializationType\":\"map\"}"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "asset-packs::Counter",
+      "jsonSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "number",
+            "serializationType": "float32"
+          },
+          "value": {
+            "type": "integer",
+            "serializationType": "int32"
+          }
+        },
+        "serializationType": "map"
+      },
+      "data": {
+        "0": {
+          "json": {
+            "id": 0,
+            "value": 0
           }
         }
       }

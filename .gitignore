@@ -20,3 +20,9 @@ dclcontext/
 cursor.config
 cursorignore
 images/scene-thumbnail.png
+
+# Local assistant and Creator Hub workspace settings
+.agents/
+.claude/
+.editor/
+skills-lock.json

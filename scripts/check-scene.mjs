@@ -27,7 +27,12 @@ for (const [id, { json: t }] of Object.entries(transforms)) {
   const w = world(id)
   assert(w.x >= 0 && w.x <= 16 && w.z >= 0 && w.z <= 16, `Entity origin out of parcel: ${names[id].json.value}`)
 }
-for (const c of composite.components) for (const id of Object.keys(c.data)) assert(transforms[id], `Missing transform for ${c.name}/${id}`)
+// Creator Hub stores editor-only scene metadata on the root entity (0).
+const rootMetadata = new Set(['core-schema::Tags', 'inspector::Nodes', 'inspector::SceneMetadata-v6', 'asset-packs::ActionTypes', 'asset-packs::Counter'])
+for (const c of composite.components) for (const id of Object.keys(c.data)) {
+  if (id === '0' && rootMetadata.has(c.name)) continue
+  assert(transforms[id], `Missing transform for ${c.name}/${id}`)
+}
 for (const entry of Object.values(components['core::AudioSource'].data)) {
   const file = entry.json.audioClipUrl
   assert(existsSync(file) && statSync(file).size > 44, `Audio missing: ${file}`)
